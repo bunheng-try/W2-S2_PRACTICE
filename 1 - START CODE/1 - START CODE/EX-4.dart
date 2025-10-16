@@ -124,11 +124,11 @@ class Payment {
 }
 
 void main() {
-  Product pro1 = Product('Heng', 20);
+  Product pro1 = Product('Chick', 20);
   Product pro2 = Product('Coke', 5);
 
   Address add1 = Address('1 st', 'Phnom Penh', '1233213');
-  Customer cus1 = Customer('Hehe', '097876633', 'loveonlyyou1@gmail.com', add1);
+  Customer cus1 = Customer('Hehe', '01122334', 'loveonlyyou1@gmail.com', add1);
 
   Order order1 = Order('2025-10-15', DeliveryType.DELIVERY, add1);
   order1.addItem(OrderItem(pro1, 2));
